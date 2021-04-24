@@ -2,9 +2,10 @@ O Express Generator DH possui muitas opções nativas do Express Generator origi
 
 Abaixo, você encontra a lista e, em breve, um detalhamento do que elas fazem.
 
-`    --version       exibe a versão do gerador
--i, --integrador     adiciona os pacotes usados no projeto integrador
--e, --ejs            adiciona suporte à engine EJS
+```
+    --version        exibe a versão do gerador
+    -i, --integrador adiciona os pacotes usados no projeto integrador
+    -e, --ejs        adiciona suporte à engine EJS
     --pug            adiciona suporte à engine PUG
     --hbs            adiciona suporte à engine Handlebars
 -H, --hogan          adiciona suporte à engine Hogan.js
@@ -14,4 +15,4 @@ Abaixo, você encontra a lista e, em breve, um detalhamento do que elas fazem.
     --git            adiciona .gitignore
 -f, --force          força a criação em diretórios não-vazios
 -h, --help           exibe informações de uso e ajuda
-`
+```
